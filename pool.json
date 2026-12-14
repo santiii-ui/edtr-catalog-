@@ -1,0 +1,913 @@
+{
+ "schema": 1,
+ "transitions": [
+  {
+   "id": "blur_swipe_left",
+   "name": "Blur swipe left",
+   "durationMs": 400,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "push",
+    "dir": "left",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.6
+   },
+   "export": {
+    "xfade": "slideleft"
+   },
+   "tags": [
+    "swipe",
+    "popular"
+   ]
+  },
+  {
+   "id": "blur_swipe_right",
+   "name": "Blur swipe right",
+   "durationMs": 400,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "push",
+    "dir": "right",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.6
+   },
+   "export": {
+    "xfade": "slideright"
+   },
+   "tags": [
+    "swipe",
+    "popular"
+   ]
+  },
+  {
+   "id": "blur_swipe_up",
+   "name": "Blur swipe up",
+   "durationMs": 400,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "push",
+    "dir": "up",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.6
+   },
+   "export": {
+    "xfade": "slideup"
+   },
+   "tags": [
+    "swipe",
+    "popular"
+   ]
+  },
+  {
+   "id": "blur_swipe_down",
+   "name": "Blur swipe down",
+   "durationMs": 400,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "push",
+    "dir": "down",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.6
+   },
+   "export": {
+    "xfade": "slidedown"
+   },
+   "tags": [
+    "swipe",
+    "popular"
+   ]
+  },
+  {
+   "id": "whip_pan",
+   "name": "Whip pan",
+   "durationMs": 350,
+   "easing": "easeInOutExpo",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "whip",
+    "dir": "left",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.9
+   },
+   "export": {
+    "xfade": "smoothleft"
+   },
+   "tags": [
+    "camera",
+    "popular"
+   ]
+  },
+  {
+   "id": "zoom_punch_in",
+   "name": "Zoom punch in",
+   "durationMs": 300,
+   "easing": "easeOutBack",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "zoom",
+    "amount": 1.4
+   },
+   "fx": {
+    "blur": 0.4
+   },
+   "export": {
+    "xfade": "zoomin"
+   },
+   "tags": [
+    "zoom",
+    "beat"
+   ]
+  },
+  {
+   "id": "zoom_punch_out",
+   "name": "Zoom punch out",
+   "durationMs": 300,
+   "easing": "easeOutBack",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "zoom",
+    "amount": 0.7
+   },
+   "fx": {
+    "blur": 0.4
+   },
+   "export": {
+    "xfade": "fadefast"
+   },
+   "tags": [
+    "zoom",
+    "beat"
+   ]
+  },
+  {
+   "id": "spin_90",
+   "name": "Spin 90",
+   "durationMs": 450,
+   "easing": "easeInOutBack",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "spin",
+    "degrees": 90
+   },
+   "fx": {
+    "blur": 0.5
+   },
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "spin"
+   ]
+  },
+  {
+   "id": "spin_180",
+   "name": "Spin 180",
+   "durationMs": 450,
+   "easing": "easeInOutBack",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "spin",
+    "degrees": 180
+   },
+   "fx": {
+    "blur": 0.5
+   },
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "spin"
+   ]
+  },
+  {
+   "id": "spin_360",
+   "name": "Spin 360",
+   "durationMs": 450,
+   "easing": "easeInOutBack",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "spin",
+    "degrees": 360
+   },
+   "fx": {
+    "blur": 0.5
+   },
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "spin"
+   ]
+  },
+  {
+   "id": "glitch_cut",
+   "name": "Glitch cut",
+   "durationMs": 250,
+   "easing": "linear",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "glitch": 0.8,
+    "rgbSplit": 0.5
+   },
+   "export": {
+    "xfade": "pixelize"
+   },
+   "tags": [
+    "glitch",
+    "popular"
+   ]
+  },
+  {
+   "id": "rgb_split_cut",
+   "name": "RGB split cut",
+   "durationMs": 250,
+   "easing": "linear",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "rgbSplit": 1.0
+   },
+   "export": {
+    "xfade": "fadefast"
+   },
+   "tags": [
+    "glitch"
+   ]
+  },
+  {
+   "id": "flash_white",
+   "name": "Flash white",
+   "durationMs": 300,
+   "easing": "easeOutQuad",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "flash": "white"
+   },
+   "export": {
+    "xfade": "fadewhite"
+   },
+   "tags": [
+    "flash",
+    "beat"
+   ]
+  },
+  {
+   "id": "flash_black",
+   "name": "Dip to black",
+   "durationMs": 400,
+   "easing": "easeInOutQuad",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "flash": "black"
+   },
+   "export": {
+    "xfade": "fadeblack"
+   },
+   "tags": [
+    "flash"
+   ]
+  },
+  {
+   "id": "light_leak",
+   "name": "Light leak",
+   "durationMs": 700,
+   "easing": "easeInOutSine",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "lightLeak": 0.8
+   },
+   "export": {
+    "xfade": "fadewhite"
+   },
+   "tags": [
+    "film"
+   ]
+  },
+  {
+   "id": "film_burn",
+   "name": "Film burn",
+   "durationMs": 700,
+   "easing": "easeInOutSine",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "filmBurn": 0.8
+   },
+   "export": {
+    "xfade": "fadewhite"
+   },
+   "tags": [
+    "film"
+   ]
+  },
+  {
+   "id": "ink_dissolve",
+   "name": "Ink dissolve",
+   "durationMs": 700,
+   "easing": "easeInOutSine",
+   "mask": {
+    "shape": "noise",
+    "feather": 0.3
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "dissolve"
+   },
+   "tags": [
+    "soft"
+   ]
+  },
+  {
+   "id": "ripple",
+   "name": "Ripple",
+   "durationMs": 600,
+   "easing": "easeInOutSine",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "ripple": 0.6
+   },
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "soft"
+   ]
+  },
+  {
+   "id": "pixelate",
+   "name": "Pixelate",
+   "durationMs": 500,
+   "easing": "easeInOutQuad",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "pixelate": 0.8
+   },
+   "export": {
+    "xfade": "pixelize"
+   },
+   "tags": [
+    "retro"
+   ]
+  },
+  {
+   "id": "luma_fade",
+   "name": "Luma fade",
+   "durationMs": 600,
+   "easing": "easeInOutSine",
+   "mask": {
+    "shape": "luma",
+    "feather": 0.2
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "soft"
+   ]
+  },
+  {
+   "id": "iris_heart",
+   "name": "Heart iris",
+   "durationMs": 600,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "heart",
+    "feather": 0.05
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "circleopen"
+   },
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "id": "iris_star",
+   "name": "Star iris",
+   "durationMs": 600,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "star",
+    "feather": 0.05
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "circleopen"
+   },
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "id": "iris_diamond",
+   "name": "Diamond iris",
+   "durationMs": 600,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "diamond",
+    "feather": 0.05
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "circleopen"
+   },
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "id": "split_doors",
+   "name": "Split doors",
+   "durationMs": 500,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "doors"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "vertopen"
+   },
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "id": "blinds",
+   "name": "Blinds",
+   "durationMs": 600,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "blinds",
+    "count": 8
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "hlslice"
+   },
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "id": "clock_wipe",
+   "name": "Clock wipe",
+   "durationMs": 600,
+   "easing": "linear",
+   "mask": {
+    "shape": "clock"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "radial"
+   },
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "id": "cube_turn",
+   "name": "Cube turn",
+   "durationMs": 600,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "cube",
+    "dir": "left"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "smoothleft"
+   },
+   "tags": [
+    "3d"
+   ]
+  },
+  {
+   "id": "page_curl",
+   "name": "Page curl",
+   "durationMs": 700,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "curl",
+    "dir": "left"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "wipeleft"
+   },
+   "tags": [
+    "3d"
+   ]
+  },
+  {
+   "id": "bounce_in",
+   "name": "Bounce in",
+   "durationMs": 500,
+   "easing": "easeOutBounce",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "push",
+    "dir": "up",
+    "amount": 1.0
+   },
+   "fx": {},
+   "export": {
+    "xfade": "slideup"
+   },
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "id": "stretch",
+   "name": "Stretch",
+   "durationMs": 400,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "stretch",
+    "dir": "left",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.3
+   },
+   "export": {
+    "xfade": "squeezeh"
+   },
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "id": "shake_cut",
+   "name": "Shake cut",
+   "durationMs": 300,
+   "easing": "linear",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "shake": 0.8
+   },
+   "export": {
+    "xfade": "fadefast"
+   },
+   "tags": [
+    "beat"
+   ]
+  },
+  {
+   "id": "mirror_flip",
+   "name": "Mirror flip",
+   "durationMs": 500,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "flip",
+    "dir": "left"
+   },
+   "fx": {},
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "3d"
+   ]
+  }
+ ],
+ "filters": [
+  {
+   "id": "golden_hour",
+   "name": "Golden hour",
+   "grade": {
+    "temperature": 25,
+    "tint": 5,
+    "saturation": 10,
+    "contrast": 5,
+    "fade": 5
+   },
+   "tags": [
+    "warm",
+    "popular"
+   ]
+  },
+  {
+   "id": "film_90s",
+   "name": "90s film",
+   "grade": {
+    "temperature": 10,
+    "contrast": -10,
+    "saturation": -10,
+    "fade": 20,
+    "grain": 35
+   },
+   "tags": [
+    "film",
+    "popular"
+   ]
+  },
+  {
+   "id": "teal_orange",
+   "name": "Teal & orange",
+   "grade": {
+    "splitShadows": [
+     190,
+     30
+    ],
+    "splitHighlights": [
+     30,
+     25
+    ],
+    "contrast": 10
+   },
+   "tags": [
+    "cinematic",
+    "popular"
+   ]
+  },
+  {
+   "id": "clean_bright",
+   "name": "Clean bright",
+   "grade": {
+    "exposure": 0.2,
+    "shadows": 20,
+    "saturation": 5,
+    "contrast": -5
+   },
+   "tags": [
+    "bright"
+   ]
+  },
+  {
+   "id": "moody_green",
+   "name": "Moody green",
+   "grade": {
+    "temperature": -10,
+    "tint": -15,
+    "saturation": -20,
+    "contrast": 15,
+    "fade": 10
+   },
+   "tags": [
+    "moody"
+   ]
+  },
+  {
+   "id": "cool_blue",
+   "name": "Cool blue",
+   "grade": {
+    "temperature": -25,
+    "saturation": 5,
+    "contrast": 5
+   },
+   "tags": [
+    "cool"
+   ]
+  },
+  {
+   "id": "faded_pastel",
+   "name": "Faded pastel",
+   "grade": {
+    "contrast": -20,
+    "saturation": -15,
+    "fade": 30,
+    "highlights": -10
+   },
+   "tags": [
+    "soft"
+   ]
+  },
+  {
+   "id": "vivid_pop",
+   "name": "Vivid pop",
+   "grade": {
+    "saturation": 30,
+    "contrast": 15,
+    "vibrance": 20
+   },
+   "tags": [
+    "bright",
+    "popular"
+   ]
+  },
+  {
+   "id": "noir",
+   "name": "Noir",
+   "grade": {
+    "saturation": -100,
+    "contrast": 30,
+    "vignette": 30,
+    "grain": 20
+   },
+   "tags": [
+    "bw"
+   ]
+  },
+  {
+   "id": "soft_bw",
+   "name": "Soft B&W",
+   "grade": {
+    "saturation": -100,
+    "contrast": -5,
+    "fade": 15
+   },
+   "tags": [
+    "bw"
+   ]
+  },
+  {
+   "id": "retro_cam",
+   "name": "Retro cam",
+   "grade": {
+    "temperature": 15,
+    "tint": 10,
+    "contrast": -5,
+    "fade": 25,
+    "grain": 45,
+    "vignette": 25
+   },
+   "tags": [
+    "film"
+   ]
+  },
+  {
+   "id": "night_city",
+   "name": "Night city",
+   "grade": {
+    "temperature": -15,
+    "tint": 10,
+    "contrast": 20,
+    "saturation": 15,
+    "highlights": -20
+   },
+   "tags": [
+    "cinematic"
+   ]
+  },
+  {
+   "id": "matte_brown",
+   "name": "Matte brown",
+   "grade": {
+    "temperature": 15,
+    "saturation": -25,
+    "fade": 25,
+    "contrast": -5
+   },
+   "tags": [
+    "warm"
+   ]
+  },
+  {
+   "id": "sunset_pink",
+   "name": "Sunset pink",
+   "grade": {
+    "temperature": 15,
+    "tint": 20,
+    "saturation": 10,
+    "highlights": -5
+   },
+   "tags": [
+    "warm"
+   ]
+  },
+  {
+   "id": "arctic",
+   "name": "Arctic",
+   "grade": {
+    "temperature": -30,
+    "exposure": 0.15,
+    "saturation": -20,
+    "contrast": 5
+   },
+   "tags": [
+    "cool"
+   ]
+  },
+  {
+   "id": "summer_haze",
+   "name": "Summer haze",
+   "grade": {
+    "exposure": 0.15,
+    "fade": 20,
+    "temperature": 10,
+    "saturation": -5
+   },
+   "tags": [
+    "bright"
+   ]
+  }
+ ]
+}

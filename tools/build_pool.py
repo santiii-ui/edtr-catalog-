@@ -1,0 +1,55 @@
+"""One-off generator for the starting recipe pool (pool.json). Safe to re-run; owner can also edit pool.json by hand."""
+import json, pathlib
+T = []
+def t(i, n, dur=500, ease="easeInOutCubic", mask=None, motion=None, fx=None, xfade="fade", tags=()):
+    T.append({"id": i, "name": n, "durationMs": dur, "easing": ease,
+              "mask": mask or {"shape": "none"}, "motion": motion or {"type": "none"},
+              "fx": fx or {}, "export": {"xfade": xfade}, "tags": list(tags)})
+for d, x in [("left", "slideleft"), ("right", "slideright"), ("up", "slideup"), ("down", "slidedown")]:
+    t(f"blur_swipe_{d}", f"Blur swipe {d}", 400, "easeInOutQuart", motion={"type": "push", "dir": d, "amount": 1.0}, fx={"blur": 0.6}, xfade=x, tags=["swipe", "popular"])
+t("whip_pan", "Whip pan", 350, "easeInOutExpo", motion={"type": "whip", "dir": "left", "amount": 1.0}, fx={"blur": 0.9}, xfade="smoothleft", tags=["camera", "popular"])
+t("zoom_punch_in", "Zoom punch in", 300, "easeOutBack", motion={"type": "zoom", "amount": 1.4}, fx={"blur": 0.4}, xfade="zoomin", tags=["zoom", "beat"])
+t("zoom_punch_out", "Zoom punch out", 300, "easeOutBack", motion={"type": "zoom", "amount": 0.7}, fx={"blur": 0.4}, xfade="fadefast", tags=["zoom", "beat"])
+for deg in (90, 180, 360):
+    t(f"spin_{deg}", f"Spin {deg}", 450, "easeInOutBack", motion={"type": "spin", "degrees": deg}, fx={"blur": 0.5}, xfade="fade", tags=["spin"])
+t("glitch_cut", "Glitch cut", 250, "linear", fx={"glitch": 0.8, "rgbSplit": 0.5}, xfade="pixelize", tags=["glitch", "popular"])
+t("rgb_split_cut", "RGB split cut", 250, "linear", fx={"rgbSplit": 1.0}, xfade="fadefast", tags=["glitch"])
+t("flash_white", "Flash white", 300, "easeOutQuad", fx={"flash": "white"}, xfade="fadewhite", tags=["flash", "beat"])
+t("flash_black", "Dip to black", 400, "easeInOutQuad", fx={"flash": "black"}, xfade="fadeblack", tags=["flash"])
+t("light_leak", "Light leak", 700, "easeInOutSine", fx={"lightLeak": 0.8}, xfade="fadewhite", tags=["film"])
+t("film_burn", "Film burn", 700, "easeInOutSine", fx={"filmBurn": 0.8}, xfade="fadewhite", tags=["film"])
+t("ink_dissolve", "Ink dissolve", 700, "easeInOutSine", mask={"shape": "noise", "feather": 0.3}, xfade="dissolve", tags=["soft"])
+t("ripple", "Ripple", 600, "easeInOutSine", fx={"ripple": 0.6}, xfade="fade", tags=["soft"])
+t("pixelate", "Pixelate", 500, "easeInOutQuad", fx={"pixelate": 0.8}, xfade="pixelize", tags=["retro"])
+t("luma_fade", "Luma fade", 600, "easeInOutSine", mask={"shape": "luma", "feather": 0.2}, xfade="fade", tags=["soft"])
+for s in ("heart", "star", "diamond"):
+    t(f"iris_{s}", f"{s.title()} iris", 600, "easeInOutCubic", mask={"shape": s, "feather": 0.05}, xfade="circleopen", tags=["shape"])
+t("split_doors", "Split doors", 500, "easeInOutCubic", mask={"shape": "doors"}, xfade="vertopen", tags=["shape"])
+t("blinds", "Blinds", 600, "easeInOutCubic", mask={"shape": "blinds", "count": 8}, xfade="hlslice", tags=["shape"])
+t("clock_wipe", "Clock wipe", 600, "linear", mask={"shape": "clock"}, xfade="radial", tags=["shape"])
+t("cube_turn", "Cube turn", 600, "easeInOutCubic", motion={"type": "cube", "dir": "left"}, xfade="smoothleft", tags=["3d"])
+t("page_curl", "Page curl", 700, "easeInOutCubic", motion={"type": "curl", "dir": "left"}, xfade="wipeleft", tags=["3d"])
+t("bounce_in", "Bounce in", 500, "easeOutBounce", motion={"type": "push", "dir": "up", "amount": 1.0}, xfade="slideup", tags=["fun"])
+t("stretch", "Stretch", 400, "easeInOutQuart", motion={"type": "stretch", "dir": "left", "amount": 1.0}, fx={"blur": 0.3}, xfade="squeezeh", tags=["fun"])
+t("shake_cut", "Shake cut", 300, "linear", fx={"shake": 0.8}, xfade="fadefast", tags=["beat"])
+t("mirror_flip", "Mirror flip", 500, "easeInOutCubic", motion={"type": "flip", "dir": "left"}, xfade="fade", tags=["3d"])
+F = []
+def f(i, n, tags=(), **g): F.append({"id": i, "name": n, "grade": g, "tags": list(tags)})
+f("golden_hour", "Golden hour", ["warm", "popular"], temperature=25, tint=5, saturation=10, contrast=5, fade=5)
+f("film_90s", "90s film", ["film", "popular"], temperature=10, contrast=-10, saturation=-10, fade=20, grain=35)
+f("teal_orange", "Teal & orange", ["cinematic", "popular"], splitShadows=[190, 30], splitHighlights=[30, 25], contrast=10)
+f("clean_bright", "Clean bright", ["bright"], exposure=0.2, shadows=20, saturation=5, contrast=-5)
+f("moody_green", "Moody green", ["moody"], temperature=-10, tint=-15, saturation=-20, contrast=15, fade=10)
+f("cool_blue", "Cool blue", ["cool"], temperature=-25, saturation=5, contrast=5)
+f("faded_pastel", "Faded pastel", ["soft"], contrast=-20, saturation=-15, fade=30, highlights=-10)
+f("vivid_pop", "Vivid pop", ["bright", "popular"], saturation=30, contrast=15, vibrance=20)
+f("noir", "Noir", ["bw"], saturation=-100, contrast=30, vignette=30, grain=20)
+f("soft_bw", "Soft B&W", ["bw"], saturation=-100, contrast=-5, fade=15)
+f("retro_cam", "Retro cam", ["film"], temperature=15, tint=10, contrast=-5, fade=25, grain=45, vignette=25)
+f("night_city", "Night city", ["cinematic"], temperature=-15, tint=10, contrast=20, saturation=15, highlights=-20)
+f("matte_brown", "Matte brown", ["warm"], temperature=15, saturation=-25, fade=25, contrast=-5)
+f("sunset_pink", "Sunset pink", ["warm"], temperature=15, tint=20, saturation=10, highlights=-5)
+f("arctic", "Arctic", ["cool"], temperature=-30, exposure=0.15, saturation=-20, contrast=5)
+f("summer_haze", "Summer haze", ["bright"], exposure=0.15, fade=20, temperature=10, saturation=-5)
+pathlib.Path("pool.json").write_text(json.dumps({"schema": 1, "transitions": T, "filters": F}, indent=1))
+print(len(T), "transitions,", len(F), "filters")
