@@ -1,38 +1,38 @@
 {
  "schema": 1,
- "week": "2026-W51",
+ "week": "2026-W52",
  "minAppVersion": "1.0.0",
  "trending": {
   "transitions": [
-   "blur_swipe_up",
-   "glitch_cut",
+   "blur_swipe_down",
    "blur_swipe_left",
    "whip_pan",
-   "pixelate",
-   "zoom_punch_in",
+   "blur_swipe_up",
+   "iris_heart",
+   "cube_turn",
    "zoom_punch_out",
-   "blinds"
+   "iris_star"
   ],
   "filters": [
-   "film_90s",
    "teal_orange",
    "vivid_pop",
-   "faded_pastel",
-   "matte_brown",
-   "noir"
+   "golden_hour",
+   "retro_cam",
+   "night_city",
+   "faded_pastel"
   ]
  },
  "new": {
   "transitions": [
+   "glitch_cut",
    "blur_swipe_left",
-   "whip_pan",
-   "shake_cut",
-   "iris_heart"
+   "iris_star",
+   "spin_180"
   ],
   "filters": [
-   "vivid_pop",
-   "matte_brown",
-   "sunset_pink"
+   "film_90s",
+   "moody_green",
+   "soft_bw"
   ]
  },
  "transitions": [
