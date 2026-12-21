@@ -6,20 +6,20 @@
   "transitions": [
    "blur_swipe_down",
    "blur_swipe_left",
-   "whip_pan",
-   "blur_swipe_up",
+   "velocity_whip",
+   "zoom_blur_punch",
    "iris_heart",
    "cube_turn",
    "zoom_punch_out",
    "iris_star"
   ],
   "filters": [
+   "showroom_gloss",
    "teal_orange",
-   "vivid_pop",
-   "golden_hour",
+   "midnight_drive",
    "retro_cam",
-   "night_city",
-   "faded_pastel"
+   "matte_black",
+   "night_city"
   ]
  },
  "new": {
@@ -721,6 +721,201 @@
    "tags": [
     "3d"
    ]
+  },
+  {
+   "id": "velocity_whip",
+   "name": "Velocity whip",
+   "durationMs": 300,
+   "easing": "easeInOutExpo",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "whip",
+    "dir": "left",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 1.0,
+    "shake": 0.3
+   },
+   "export": {
+    "xfade": "smoothleft"
+   },
+   "tags": [
+    "car",
+    "speed",
+    "popular"
+   ]
+  },
+  {
+   "id": "bass_shake_cut",
+   "name": "Bass shake cut",
+   "durationMs": 200,
+   "easing": "linear",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "shake": 1.0,
+    "flash": "white"
+   },
+   "export": {
+    "xfade": "fadewhite"
+   },
+   "tags": [
+    "car",
+    "beat",
+    "popular"
+   ]
+  },
+  {
+   "id": "zoom_blur_punch",
+   "name": "Zoom blur punch",
+   "durationMs": 250,
+   "easing": "easeOutBack",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "zoom",
+    "amount": 1.6
+   },
+   "fx": {
+    "blur": 0.8
+   },
+   "export": {
+    "xfade": "zoomin"
+   },
+   "tags": [
+    "car",
+    "zoom",
+    "popular"
+   ]
+  },
+  {
+   "id": "headlight_flash",
+   "name": "Headlight flash",
+   "durationMs": 350,
+   "easing": "easeOutQuad",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "flash": "white",
+    "lightLeak": 0.6
+   },
+   "export": {
+    "xfade": "fadewhite"
+   },
+   "tags": [
+    "car",
+    "flash"
+   ]
+  },
+  {
+   "id": "rev_glitch",
+   "name": "Rev glitch",
+   "durationMs": 250,
+   "easing": "linear",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "none"
+   },
+   "fx": {
+    "glitch": 0.6,
+    "rgbSplit": 0.8,
+    "shake": 0.5
+   },
+   "export": {
+    "xfade": "pixelize"
+   },
+   "tags": [
+    "car",
+    "glitch",
+    "popular"
+   ]
+  },
+  {
+   "id": "drift_spin",
+   "name": "Drift spin",
+   "durationMs": 400,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "spin",
+    "degrees": 90
+   },
+   "fx": {
+    "blur": 0.7
+   },
+   "export": {
+    "xfade": "fade"
+   },
+   "tags": [
+    "car",
+    "spin"
+   ]
+  },
+  {
+   "id": "tunnel_zoom",
+   "name": "Tunnel zoom",
+   "durationMs": 450,
+   "easing": "easeInOutCubic",
+   "mask": {
+    "shape": "circle",
+    "feather": 0.2
+   },
+   "motion": {
+    "type": "zoom",
+    "amount": 0.6
+   },
+   "fx": {
+    "blur": 0.6
+   },
+   "export": {
+    "xfade": "circleopen"
+   },
+   "tags": [
+    "car",
+    "zoom"
+   ]
+  },
+  {
+   "id": "night_streak_swipe",
+   "name": "Night streak swipe",
+   "durationMs": 300,
+   "easing": "easeInOutQuart",
+   "mask": {
+    "shape": "none"
+   },
+   "motion": {
+    "type": "push",
+    "dir": "left",
+    "amount": 1.0
+   },
+   "fx": {
+    "blur": 0.9,
+    "lightLeak": 0.4
+   },
+   "export": {
+    "xfade": "slideleft"
+   },
+   "tags": [
+    "car",
+    "swipe",
+    "popular"
+   ]
   }
  ],
  "filters": [
@@ -942,6 +1137,102 @@
    },
    "tags": [
     "bright"
+   ]
+  },
+  {
+   "id": "midnight_drive",
+   "name": "Midnight drive",
+   "grade": {
+    "temperature": -20,
+    "tint": 5,
+    "contrast": 25,
+    "saturation": -10,
+    "highlights": -15,
+    "shadows": -10,
+    "vignette": 30
+   },
+   "tags": [
+    "car",
+    "moody",
+    "popular"
+   ]
+  },
+  {
+   "id": "showroom_gloss",
+   "name": "Showroom gloss",
+   "grade": {
+    "contrast": 20,
+    "vibrance": 25,
+    "highlights": -10,
+    "shadows": 10
+   },
+   "tags": [
+    "car",
+    "bright",
+    "popular"
+   ]
+  },
+  {
+   "id": "street_teal",
+   "name": "Street teal",
+   "grade": {
+    "splitShadows": [
+     195,
+     35
+    ],
+    "splitHighlights": [
+     35,
+     25
+    ],
+    "contrast": 20,
+    "saturation": -5
+   },
+   "tags": [
+    "car",
+    "cinematic",
+    "popular"
+   ]
+  },
+  {
+   "id": "tokyo_neon",
+   "name": "Tokyo neon",
+   "grade": {
+    "tint": 20,
+    "temperature": -10,
+    "saturation": 25,
+    "contrast": 15
+   },
+   "tags": [
+    "car",
+    "night"
+   ]
+  },
+  {
+   "id": "matte_black",
+   "name": "Matte black",
+   "grade": {
+    "saturation": -30,
+    "contrast": 10,
+    "fade": 15,
+    "vignette": 25
+   },
+   "tags": [
+    "car",
+    "moody"
+   ]
+  },
+  {
+   "id": "desert_run",
+   "name": "Desert run",
+   "grade": {
+    "temperature": 25,
+    "contrast": 15,
+    "fade": 10,
+    "grain": 15
+   },
+   "tags": [
+    "car",
+    "warm"
    ]
   }
  ]
